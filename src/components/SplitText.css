@@ -1,0 +1,4 @@
+.split-parent{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em;white-space:nowrap}
+.split-char{display:inline-block;opacity:var(--from-opacity);transform:translate3d(var(--from-x),var(--from-y),0);will-change:transform,opacity}
+.split-parent.is-visible .split-char{opacity:var(--to-opacity);transform:translate3d(var(--to-x),var(--to-y),0);transition:transform var(--char-duration) var(--char-ease) var(--char-delay),opacity .7s ease-out var(--char-delay)}
+@media(prefers-reduced-motion:reduce){.split-char,.split-parent.is-visible .split-char{opacity:1;transform:none;transition:none}}
